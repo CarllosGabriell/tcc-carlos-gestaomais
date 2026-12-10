@@ -9,7 +9,7 @@ Este projeto apresenta o desenvolvimento do Gestão+, um aplicativo móvel volta
 - Autor(a): Carlos
 
 ## Situação
-Em desenvolvimento. Estrutura inicial do aplicativo Gestao+ organizada.
+Em desenvolvimento. Primeira versao publicada no GitHub.
 
 ## Estrutura do repositório
 - codigo/ : código-fonte do aplicativo desenvolvido em Flutter
